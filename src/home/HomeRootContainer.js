@@ -9,4 +9,5 @@ function mapDispatchToProps (dispatch) {
   return {}
 }
 
-export default connect(mapStateToProps, mapDispatchToProps)(HomeNav)
+// export default connect(mapStateToProps, mapDispatchToProps)(HomeNav)
+export default HomeNav
