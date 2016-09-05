@@ -5,7 +5,7 @@ import navigationBar from 'HSNavBar'
 
 const initialRoute = {component: Home}
 
-class App extends Component {
+class HomeNav extends Component {
   constructor () {
     super()
     this.renderScene = this.renderScene.bind(this)
@@ -25,4 +25,4 @@ class App extends Component {
   }
 }
 
-export default App
+export default HomeNav
